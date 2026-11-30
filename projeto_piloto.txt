@@ -1,0 +1,87 @@
+Construa do zero, em uma única execução completa, o episódio piloto em Remotion (React + TypeScript) para a série de suspense minimalista 2D **"PROTOCOLO TURNO ZERO — EP. 01: A SUBESTAÇÃO 09"** em formato horizontal 16:9 (1920x1080, 30fps).
+
+Este prompt contém todo o roteiro, os textos exatos de narração e legendas, a arquitetura de código e o pipeline de áudio. Execute todas as etapas abaixo em sequência sem parar para fazer perguntas.
+
+---
+
+### ETAPA 1: Geração da Narração e Preparação dos Áudios (`public/audio/`)
+1. Crie a pasta `public/audio/`.
+2. Utilize uma ferramenta de TTS em Português do Brasil (ex: `edge-tts` ou `msedge-tts` via Node/Python com a voz masculina grave `pt-BR-AntonioNeural`, ajuste de tom grave `-6Hz` e velocidade `-5%` para ritmo pausado de suspense) para gerar **5 arquivos MP3 separados** a partir dos textos exatos definidos na Etapa 2 abaixo:
+   - `public/audio/ato1_contrato.mp3`
+   - `public/audio/ato2_regras.mp3`
+   - `public/audio/ato3_apagao.mp3`
+   - `public/audio/ato4_monitores.mp3`
+   - `public/audio/ato5_gancho.mp3`
+3. IMPORTANTE: Salve também os textos limpos em `src/data/narrationScripts.ts` caso o usuário queira substituir os 5 MP3s futuramente por locução do ElevenLabs/microfone sem quebrar o sincronismo (o Remotion vai recalcular os frames automaticamente pela duração real dos arquivos).
+
+---
+
+### ETAPA 2: Roteiro Completo, Textos de Narração e Direção Visual (5 Atos)
+
+#### ATO 1: O Contrato e o Isolamento (`ato1_contrato.mp3`)
+- **Texto exato da Narração:**
+  > "Você não aceita um emprego no meio da serra, a quarenta quilômetros da cidade mais próxima, porque gosta de paisagem. Você aceita porque o pagamento por seis horas de vigia noturna cobre três meses de aluguel. O lugar se chama Subestação Zero Nove. Uma estrutura antiga de concreto e aço cercada por pinheiros altos e neblina espessa. Seu trabalho é simples no papel: monitorar os painéis de tensão da meia-noite às seis da manhã e garantir que os transformadores não superaqueçam. Quando o supervisor da tarde entrega as chaves para você, ele não explica como operar as máquinas. Ele não mostra onde fica o quadro de disjuntores, nem o número da manutenção de emergência. Ele apenas coloca sobre a mesa um cartão magnético cinza e uma folha plastificada com três instruções impressas em letras pretas. Ele diz para você ler em voz alta antes que ele tranque o portão por fora."
+- **Animações SVG no Palco (0% a 100% da duração do áudio):**
+  - `0%–33%`: Contracheque minimalista em SVG com contador animado subindo até `3X` em verde (`#2EA043`) e carimbo vermelho (`#D92B2B`) `SIGILO ABSOLUTO` batendo com `spring`. Transição para mapa topográfico mostrando linha pontilhada de `40 KM` até um ponto isolado na serra.
+  - `33%–66%`: Silhueta geométrica da Subestação 09 cercada por pinheiros em parallax e camadas de neblina deslizando; relógio digital marca `00:00 → 06:00`.
+  - `66%–100%`: Mesa metálica com cartão magnético cinza e folha plastificada; corte para portão externo fechando com cadeado SVG travando.
+
+#### ATO 2: As Três Regras (`ato2_regras.mp3`)
+- **Texto exato da Narração:**
+  > "Regra número um: se o gerador principal parar durante a madrugada, nunca abra a porta de aço do Setor C, não importa quem bata do outro lado. Regra número dois: se o rádio transmissor chamar pelo seu nome, não responda. O protocolo exige que você responda apenas se chamarem pelo seu código de turno: Operador Sete. Regra número três: exatamente às três e trinta e três da manhã, desligue todos os monitores da sala de controle por quatro minutos inteiros. Não olhe para o corredor durante esse tempo. O supervisor entra na caminhonete e vai embora. O som do motor desaparece na estrada de terra. Agora, só existe você e o zumbido elétrico."
+- **Animações SVG no Palco (0% a 100% da duração do áudio):**
+  - `0%–78%`: Split-screen infográfico: à esquerda, a folha plastificada destacando cada item ativo; à direita, ícones animados surgem conforme cada regra:
+    - Regra 1: Porta de aço `SETOR C` com ícone ❌ vermelho pulsante.
+    - Regra 2: Rádio transmissor com onda verde ✔️ e badge `CÓDIGO: OP-07`.
+    - Regra 3: Relógio digital cravado em `03:33` e ícone de monitores desligando por `04:00 MIN`.
+  - `78%–100%`: Faróis traseiros vermelhos da caminhonete do supervisor diminuindo até desaparecer na estrada escura.
+
+#### ATO 3: O Apagão no Setor C (`ato3_apagao.mp3`)
+- **Texto exato da Narração:**
+  > "As primeiras duas horas passam devagar. Você toma café frio, anota a voltagem na prancheta e observa os ponteiros analógicos vibrarem dentro da faixa verde. Tudo parece normal. Às duas e quarenta e um da manhã, os ponteiros despencam para zero em menos de um segundo. O zumbido constante dos transformadores morre. As luzes brancas do teto apagam, e a sala mergulha na luz vermelha das lâmpadas de emergência. O silêncio lá fora é absoluto — nem o vento parece soprar. Então, você ouve passos pesados no corredor metálico. Passos lentos que param bem diante da porta de aço do Setor C. Três batidas firmes. Uma pausa. Mais duas batidas. É exatamente o mesmo código de batida que o supervisor usou quando chegou. Uma voz abafada através do metal diz: Abre aqui, esqueci minha prancheta na sala. Você dá dois passos em direção à maçaneta. Seu dedo encosta no aço gelado. Mas você olha para a folha plastificada no seu bolso. O supervisor foi embora há quase três horas. Você recua em silêncio."
+- **Animações SVG no Palco (0% a 100% da duração do áudio):**
+  - `0%–26%`: Painel com 3 medidores analógicos SVG (ponteiros vibrando na zona verde); relógio acelera de `00:15` para `02:41`.
+  - `26%–46%`: Apagão súbito: ponteiros caem a zero, ambiente muda instantaneamente de cinza-frio (`#0D0F12`) para vermelho escuro de emergência (`#2A0808`).
+  - `46%–80%`: Planta baixa da subestação mostra pontos de pegadas avançando pelo corredor até a porta do Setor C; ondas sonoras visuais (`3 batidas` + pausa + `2 batidas`) vibram na porta de metal.
+  - `80%–100%`: `<OperatorCharacter pose="reaching" lighting="emergency" />` estende a mão até a maçaneta, zoom no cartão da Regra 1 no bolso, e ele recua para as sombras.
+
+#### ATO 4: Os Quatro Minutos no Escuro (`ato4_monitores.mp3`)
+- **Texto exato da Narração:**
+  > "As batidas param. Os passos não se afastam — eles simplesmente cessam. O relógio na parede marca três e trinta e dois. A energia ainda não voltou, mas os monitores auxiliares continuam acesos pela bateria de reserva, iluminando a sala com um brilho azulado. Três e trinta e três. Você aperta o botão principal e desliga todas as telas. A sala fica quase totalmente escura. Sentado na cadeira, você mantém os olhos fixos nos números vermelhos do relógio digital, contando os segundos. Um minuto. Dois minutos. No vidro preto e desligado do monitor central à sua frente, você nota um reflexo fraco da luz de emergência do corredor. Há uma silhueta alta parada logo atrás da sua cadeira. Ela não se mexe. Não respira. No mesmo instante, o rádio sobre a mesa chia e uma voz idêntica à sua pergunta: Ei... você ainda está aí? Você trava a mandíbula e não emite nenhum som. O relógio muda para três e trinta e sete. Você liga os monitores. A cadeira atrás de você está vazia."
+- **Animações SVG no Palco (0% a 100% da duração do áudio):**
+  - `0%–33%`: Relógio avança de `03:32` para `03:33`; mão pressiona interruptor e os 3 monitores desligam com animação clássica de colapso horizontal CRT.
+  - `33%–66%`: Close no protagonista sentado (`<OperatorCharacter pose="sitting" lighting="dark" />`) iluminado apenas pelos dígitos vermelhos do relógio; no reflexo da tela escura à frente, uma silhueta alta e sem rosto surge gradualmente atrás da cadeira.
+  - `66%–100%`: Rádio na mesa emite ondas de estática vermelhas com o balão `"Ei... você ainda está aí?"`; relógio avança até `03:37`, luzes voltam e o reflexo mostra a sala vazia.
+
+#### ATO 5: A Quarta Regra (`ato5_gancho.mp3`)
+- **Texto exato da Narração:**
+  > "Às cinco e cinquenta e cinco, a energia principal retorna sozinha, como se nada tivesse acontecido. Às seis em ponto, o portão externo destranca automaticamente. Antes de sair, você abre a gaveta metálica da mesa para guardar a folha plastificada junto com os relatórios do turno. No fundo da gaveta, embaixo de uma pasta velha, você encontra outra folha idêntica. Ela está assinada por um operador com a data de ontem. E no verso, escrita às pressas com caneta vermelha, existe uma quarta linha que não estava no seu manual: Regra número quatro: se você sobreviveu à primeira noite... não volte na segunda."
+- **Animações SVG no Palco (0% a 100% da duração do áudio):**
+  - `0%–33%`: Luzes brancas religam; relógio bate `06:00` e ícone de cadeado externo muda para verde aberto.
+  - `33%–66%`: Visão top-down da gaveta metálica abrindo; mão retira uma segunda folha plastificada com assinatura e data de ontem.
+  - `66%–100%`: Folha gira em perspectiva (`scaleX` simulando flip 3D) revelando texto manuscrito em vermelho: `"REGRA 4: SE VOCÊ SOBREVIVEU À PRIMEIRA NOITE... NÃO VOLTE NA SEGUNDA."`. Zoom lento na frase e corte seco para preto com título `PROTOCOLO TURNO ZERO — FIM DO EPISÓDIO 01` nos últimos 45 frames.
+
+---
+
+### ETAPA 3: Arquitetura de Código (`src/`)
+Limpe os arquivos antigos de teste do Short e implemente exatamente esta estrutura (camelCase para funções/variáveis, PascalCase para componentes):
+
+- `src/Root.tsx`:
+  - Registra a composição `PilotEpisode` (1920x1080, 30fps).
+  - Usa `calculateMetadata` com `@remotion/media-utils` (`getAudioDurationInSeconds`) para medir a duração real dos 5 arquivos `public/audio/ato1_contrato.mp3` até `ato5_gancho.mp3` (adicionando +0.5s de respiro entre atos) e calcular `durationInFrames` total e o array `actDurationsInFrames`.
+- `src/data/narrationScripts.ts`:
+  - Exporta os textos completos dos 5 atos e divide cada narração em frases curtas com pesos proporcionais de tempo (`startRatio`, `endRatio`, `text`) para sincronizar as legendas automaticamente com o áudio de cada ato.
+- `src/components/CinematicFrame.tsx`:
+  - Wrapper 1920x1080 com barras letterbox pretas (60px topo e rodapé), HUD minimalista no canto superior esquerdo (`PROTOCOLO TURNO ZERO // EP. 01 — SUBESTAÇÃO 09`), relógio dinâmico no canto superior direito e componente `<SubtitleBar />` centralizado na base acima do letterbox.
+- `src/components/OperatorCharacter.tsx`:
+  - SVG minimalista no estilo stickman evoluído (cabeça redonda branca com contorno preto `#111`, olhos expressivos com piscada procedural, capacete amarelo de técnico com lanterna frontal e uniforme escuro). Props tipadas: `pose` (`'idle' | 'walking' | 'reaching' | 'sitting'`), `facing` (`'left' | 'right'`), `lighting` (`'normal' | 'emergency' | 'dark'`).
+- `src/acts/Act1Contract.tsx`, `Act2Rules.tsx`, `Act3Blackout.tsx`, `Act4Monitors.tsx`, `Act5Cliffhanger.tsx`:
+  - Cada ato usa `useCurrentFrame()` e `durationInFrames` (via `useVideoConfig()`) para mapear o progresso normalizado `progress = frame / durationInFrames` (`0` a `1`), garantindo que toda animação visual acompanhe o ritmo exato da narração independente da velocidade da voz, além de tocar `<Audio src={staticFile('audio/atoX_....mp3')} />`.
+
+---
+
+### ETAPA 4: Regras Técnicas e Entrega
+- Utilize apenas pacotes nativos do Remotion (`remotion`, `@remotion/media-utils`) e SVG inline puro.
+- Garanta `{ extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }` em todos os `interpolate`.
+- Rode `npm run lint` e `npx tsc --noEmit` para validar zero erros.
+- Renderize o vídeo final completo em `out/episodio-01-piloto.mp4` (`npx remotion render PilotEpisode out/episodio-01-piloto.mp4`).
