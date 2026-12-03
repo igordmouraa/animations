@@ -1,0 +1,35 @@
+{
+  "narration": "Você compraria a Torre Eiffel? Em 1925, em Paris, o golpista Victor Lustig fingiu ser funcionário do governo. Disse ao comerciante André Poisson que a torre ia ser desmontada e vendida como ferro-velho. Poisson ficou animado e pagou na hora! Lustig pegou o dinheiro e sumiu! De vergonha, Poisson nunca contou para a polícia. E o pior? Depois, Lustig voltou para tentar vender a torre de novo!",
+  "beats": [
+    {
+      "start": 0.0,
+      "end": 4.5,
+      "action": "Gancho sobre comprar a Torre Eiffel e apresentacao de Paris 1925"
+    },
+    {
+      "start": 4.5,
+      "end": 7.7,
+      "action": "Victor Lustig se passa por funcionario do governo"
+    },
+    {
+      "start": 7.7,
+      "end": 12.4,
+      "action": "Lustig inventa que a torre sera desmontada e vendida como ferro-velho"
+    },
+    {
+      "start": 12.4,
+      "end": 15.85,
+      "action": "Poisson animado paga e o dinheiro passa de mao em mao ate Lustig sumir"
+    },
+    {
+      "start": 15.85,
+      "end": 20.45,
+      "action": "Com vergonha, Poisson sozinho nunca chama a policia"
+    },
+    {
+      "start": 20.45,
+      "end": 24.67,
+      "action": "Virada: Lustig volta para tentar vender a torre de novo"
+    }
+  ]
+}

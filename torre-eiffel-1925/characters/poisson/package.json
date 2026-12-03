@@ -1,0 +1,1245 @@
+{
+  "schema": "b6-puppet/1",
+  "binding_version": 2,
+  "character_id": "poisson",
+  "display_name": "André Poisson",
+  "coordinate_system": {
+    "feet_origin": [
+      0,
+      0
+    ],
+    "x": "right",
+    "y": "down",
+    "units": "local painted stage pixels"
+  },
+  "views": {
+    "front": {
+      "facing": "forward",
+      "sprites": {
+        "body": {
+          "path": "front/body.png",
+          "sha256": "0230bcc04cdeb1c7bbae884d32b4844d1682533393edb682763f5f173d56cf67",
+          "image_to_local": [
+            [
+              0.3333333333333333,
+              0,
+              -90
+            ],
+            [
+              0,
+              0.3333333333333333,
+              -270
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "head": {
+          "path": "front/head.png",
+          "sha256": "ef240e528adf29bc19673ac409cad43ba59863881e117288478af9192c448200",
+          "image_to_local": [
+            [
+              0.5,
+              0,
+              -100
+            ],
+            [
+              0,
+              0.5,
+              -435
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "heads": {
+          "sorriso": {
+            "path": "front/head-sorriso.png",
+            "sha256": "9e7a148f35f07863f1adcc824934ee7a7d82f49ad9a07b39d035c711c5e9b620",
+            "image_to_local": [
+              [
+                0.5,
+                0,
+                -100
+              ],
+              [
+                0,
+                0.5,
+                -435
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "animado": {
+            "path": "front/head-animado.png",
+            "sha256": "8deee1ff920e9d62c098f7befc9ee257e780f0b1c5021954135142890b4dbecd",
+            "image_to_local": [
+              [
+                0.5,
+                0,
+                -100
+              ],
+              [
+                0,
+                0.5,
+                -435
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "chocado": {
+            "path": "front/head-chocado.png",
+            "sha256": "fbf7ed721632bc18726e6d5503b398bba038a9e572591598e7b9c32ec2a543e5",
+            "image_to_local": [
+              [
+                0.5,
+                0,
+                -100
+              ],
+              [
+                0,
+                0.5,
+                -435
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "vergonha": {
+            "path": "front/head-vergonha.png",
+            "sha256": "11ec29478cb1487f44a00f4e88b9a9382afa277cebedbdef96a02de7348f7ba7",
+            "image_to_local": [
+              [
+                0.5,
+                0,
+                -100
+              ],
+              [
+                0,
+                0.5,
+                -435
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "desconfiado": {
+            "path": "front/head-desconfiado.png",
+            "sha256": "53fee7056f40ff21f78464049151d42578cd5352d877d192127dfa8f78ca5b41",
+            "image_to_local": [
+              [
+                0.5,
+                0,
+                -100
+              ],
+              [
+                0,
+                0.5,
+                -435
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ]
+          }
+        }
+      },
+      "arms": {
+        "left": {
+          "socket": [
+            -60.78,
+            -208.33
+          ],
+          "exit_normal": [
+            -0.5547,
+            0.8321
+          ],
+          "exit_center": [
+            -62.9988,
+            -205.00160000000002
+          ],
+          "outlet_segment": [
+            [
+              -71.98548,
+              -210.99236000000002
+            ],
+            [
+              -54.01212,
+              -199.01084000000003
+            ]
+          ],
+          "cuff_depth": 4,
+          "lengths": [
+            64,
+            62
+          ],
+          "pole": -1,
+          "upper_angle_range_deg": [
+            85,
+            110
+          ],
+          "elbow_bend_range_deg": [
+            5,
+            115
+          ],
+          "max_ik_offset": 80,
+          "ink_width": 4.4,
+          "hand_radius": 7.8,
+          "depth": "near",
+          "layer": "front",
+          "cuff": {
+            "path": "front/cuff-left.png",
+            "sha256": "5b80819eb981b9acff67dcbae499e69a59552d3c59c60751bb3a1b7cf1c3f1c4",
+            "image_to_local": [
+              [
+                0.3333333333333333,
+                0,
+                -90
+              ],
+              [
+                0,
+                0.3333333333333333,
+                -270
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "poses": {
+            "rest": [
+              90,
+              10
+            ],
+            "reach": [
+              105,
+              65
+            ],
+            "offer": [
+              90,
+              110
+            ],
+            "receive": [
+              102,
+              95
+            ],
+            "retract": [
+              95,
+              40
+            ]
+          }
+        },
+        "right": {
+          "socket": [
+            60.78,
+            -208.33
+          ],
+          "exit_normal": [
+            0.5547,
+            0.8321
+          ],
+          "exit_center": [
+            62.9988,
+            -205.00160000000002
+          ],
+          "outlet_segment": [
+            [
+              54.01212,
+              -199.01084000000003
+            ],
+            [
+              71.98548,
+              -210.99236000000002
+            ]
+          ],
+          "cuff_depth": 4,
+          "lengths": [
+            64,
+            62
+          ],
+          "pole": 1,
+          "upper_angle_range_deg": [
+            70,
+            95
+          ],
+          "elbow_bend_range_deg": [
+            5,
+            115
+          ],
+          "max_ik_offset": 80,
+          "ink_width": 4.4,
+          "hand_radius": 7.8,
+          "depth": "near",
+          "layer": "front",
+          "cuff": {
+            "path": "front/cuff-right.png",
+            "sha256": "9a1d46c79b49456b311ece373efe38b1b00e70870ba213afa98df6d264cfc69a",
+            "image_to_local": [
+              [
+                0.3333333333333333,
+                0,
+                -90
+              ],
+              [
+                0,
+                0.3333333333333333,
+                -270
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "poses": {
+            "rest": [
+              90,
+              10
+            ],
+            "reach": [
+              75,
+              65
+            ],
+            "offer": [
+              90,
+              110
+            ],
+            "receive": [
+              78,
+              95
+            ],
+            "retract": [
+              85,
+              40
+            ]
+          }
+        }
+      },
+      "legs": {
+        "left": {
+          "hip": [
+            -18,
+            -92
+          ],
+          "ankle": [
+            -20,
+            -10.4
+          ],
+          "lengths": [
+            41,
+            41
+          ],
+          "ink_width": 4.4,
+          "foot_size": [
+            15,
+            5.5
+          ],
+          "foot_forward": 1,
+          "plant_y": 0
+        },
+        "right": {
+          "hip": [
+            22,
+            -92
+          ],
+          "ankle": [
+            24,
+            -10.4
+          ],
+          "lengths": [
+            41,
+            41
+          ],
+          "ink_width": 4.4,
+          "foot_size": [
+            15,
+            5.5
+          ],
+          "foot_forward": 1,
+          "plant_y": 0
+        }
+      },
+      "ink_color": "#3a2626",
+      "arm_depth_order": [
+        "left",
+        "right"
+      ],
+      "neck_attachment": {
+        "mount_polygon": [
+          [
+            -12,
+            -258
+          ],
+          [
+            12,
+            -258
+          ],
+          [
+            12,
+            -248
+          ],
+          [
+            -12,
+            -248
+          ]
+        ],
+        "min_overlap_fraction": 0.9,
+        "min_overlap_thickness": 6.0
+      }
+    },
+    "three_quarter": {
+      "facing": "three-quarter right",
+      "sprites": {
+        "body": {
+          "path": "three_quarter/body.png",
+          "sha256": "984c5a6bba298ed27807ed4530f722d8e2cce516fbc7cbc3930e2174c1e5ba59",
+          "image_to_local": [
+            [
+              0.3333333333333333,
+              0,
+              -90
+            ],
+            [
+              0,
+              0.3333333333333333,
+              -270
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "head": {
+          "path": "three_quarter/head.png",
+          "sha256": "8044169c9d0469183f79bcec66c7a492570b912d0d2f42659168addcf78cfb76",
+          "image_to_local": [
+            [
+              0.5,
+              0,
+              -100
+            ],
+            [
+              0,
+              0.5,
+              -435
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "heads": {
+          "sorriso": {
+            "path": "three_quarter/head-sorriso.png",
+            "sha256": "3e91a629c35e2e657c401d011bac1267f2e9eb323c9a8cbd5fc0b478168eaa3d",
+            "image_to_local": [
+              [
+                0.5,
+                0,
+                -100
+              ],
+              [
+                0,
+                0.5,
+                -435
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "animado": {
+            "path": "three_quarter/head-animado.png",
+            "sha256": "11ff96f116a961a2a4d7de6c4cdba9e0e08d4d2d53cbaf12ee6e4fde62ae0e2f",
+            "image_to_local": [
+              [
+                0.5,
+                0,
+                -100
+              ],
+              [
+                0,
+                0.5,
+                -435
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "chocado": {
+            "path": "three_quarter/head-chocado.png",
+            "sha256": "d4f3b8ea6e0c47fb8f4eb5646b09edef1bbbeb192dd8cb983a546cbd67906e44",
+            "image_to_local": [
+              [
+                0.5,
+                0,
+                -100
+              ],
+              [
+                0,
+                0.5,
+                -435
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "vergonha": {
+            "path": "three_quarter/head-vergonha.png",
+            "sha256": "f307362c47f2dd79f4037ebaec7030f93bf75c3a30c7cee368cc019f20831984",
+            "image_to_local": [
+              [
+                0.5,
+                0,
+                -100
+              ],
+              [
+                0,
+                0.5,
+                -435
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "desconfiado": {
+            "path": "three_quarter/head-desconfiado.png",
+            "sha256": "d6e535f4997b64946748798e165c0d93f585a25ad10804f74b573677498fa29e",
+            "image_to_local": [
+              [
+                0.5,
+                0,
+                -100
+              ],
+              [
+                0,
+                0.5,
+                -435
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ]
+          }
+        }
+      },
+      "arms": {
+        "left": {
+          "socket": [
+            -45.44,
+            -210.93
+          ],
+          "exit_normal": [
+            -0.5145,
+            0.8575
+          ],
+          "exit_center": [
+            -47.498,
+            -207.5
+          ],
+          "outlet_segment": [
+            [
+              -56.759,
+              -213.0566
+            ],
+            [
+              -38.236999999999995,
+              -201.9434
+            ]
+          ],
+          "cuff_depth": 4,
+          "lengths": [
+            64,
+            62
+          ],
+          "pole": -1,
+          "upper_angle_range_deg": [
+            85,
+            110
+          ],
+          "elbow_bend_range_deg": [
+            5,
+            115
+          ],
+          "max_ik_offset": 80,
+          "ink_width": 4.4,
+          "hand_radius": 7.8,
+          "depth": "far",
+          "layer": "back",
+          "cuff": {
+            "path": "three_quarter/cuff-left.png",
+            "sha256": "aa262912e15b8793f0d5896acdff53ef11e32ce72f92c08e375b22ff79db8411",
+            "image_to_local": [
+              [
+                0.3333333333333333,
+                0,
+                -90
+              ],
+              [
+                0,
+                0.3333333333333333,
+                -270
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "poses": {
+            "rest": [
+              90,
+              10
+            ],
+            "reach": [
+              105,
+              65
+            ],
+            "offer": [
+              90,
+              110
+            ],
+            "receive": [
+              102,
+              95
+            ],
+            "retract": [
+              95,
+              40
+            ]
+          }
+        },
+        "right": {
+          "socket": [
+            51.19,
+            -207.27
+          ],
+          "exit_normal": [
+            0.5767,
+            0.817
+          ],
+          "exit_center": [
+            53.4968,
+            -204.002
+          ],
+          "outlet_segment": [
+            [
+              44.6732,
+              -197.77364
+            ],
+            [
+              62.3204,
+              -210.23036000000002
+            ]
+          ],
+          "cuff_depth": 4,
+          "lengths": [
+            64,
+            62
+          ],
+          "pole": 1,
+          "upper_angle_range_deg": [
+            70,
+            95
+          ],
+          "elbow_bend_range_deg": [
+            5,
+            115
+          ],
+          "max_ik_offset": 80,
+          "ink_width": 4.4,
+          "hand_radius": 7.8,
+          "depth": "near",
+          "layer": "front",
+          "cuff": {
+            "path": "three_quarter/cuff-right.png",
+            "sha256": "7f54970c4c9218a0b44c47c85aa8642d25acad5dcdf93123f557a32276ec31e6",
+            "image_to_local": [
+              [
+                0.3333333333333333,
+                0,
+                -90
+              ],
+              [
+                0,
+                0.3333333333333333,
+                -270
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "poses": {
+            "rest": [
+              90,
+              10
+            ],
+            "reach": [
+              75,
+              65
+            ],
+            "offer": [
+              90,
+              110
+            ],
+            "receive": [
+              78,
+              95
+            ],
+            "retract": [
+              85,
+              40
+            ]
+          }
+        }
+      },
+      "legs": {
+        "left": {
+          "hip": [
+            -14,
+            -92
+          ],
+          "ankle": [
+            -16,
+            -10.4
+          ],
+          "lengths": [
+            41,
+            41
+          ],
+          "ink_width": 4.4,
+          "foot_size": [
+            15,
+            5.5
+          ],
+          "foot_forward": 1,
+          "plant_y": 0
+        },
+        "right": {
+          "hip": [
+            20,
+            -92
+          ],
+          "ankle": [
+            22,
+            -10.4
+          ],
+          "lengths": [
+            41,
+            41
+          ],
+          "ink_width": 4.4,
+          "foot_size": [
+            15,
+            5.5
+          ],
+          "foot_forward": 1,
+          "plant_y": 0
+        }
+      },
+      "ink_color": "#3a2626",
+      "arm_depth_order": [
+        "left",
+        "right"
+      ],
+      "neck_attachment": {
+        "mount_polygon": [
+          [
+            -12,
+            -258
+          ],
+          [
+            12,
+            -258
+          ],
+          [
+            12,
+            -248
+          ],
+          [
+            -12,
+            -248
+          ]
+        ],
+        "min_overlap_fraction": 0.9,
+        "min_overlap_thickness": 6.0
+      }
+    },
+    "side": {
+      "facing": "profile right",
+      "sprites": {
+        "body": {
+          "path": "side/body.png",
+          "sha256": "8aa8962fff4c61321c1be0a61900e3a69c8642a1551d12f2d2d36f6a70f39a49",
+          "image_to_local": [
+            [
+              0.3333333333333333,
+              0,
+              -90
+            ],
+            [
+              0,
+              0.3333333333333333,
+              -270
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "head": {
+          "path": "side/head.png",
+          "sha256": "522eda65accf9bd18d292f465372b3fbf56e2afb375c7006cfd459395a864d34",
+          "image_to_local": [
+            [
+              0.5,
+              0,
+              -100
+            ],
+            [
+              0,
+              0.5,
+              -435
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "heads": {
+          "sorriso": {
+            "path": "side/head-sorriso.png",
+            "sha256": "1363aadacc4c6fa8fbc0e91df1411ae4d14dc2254342c3bd33d3b0174f39fc0e",
+            "image_to_local": [
+              [
+                0.5,
+                0,
+                -100
+              ],
+              [
+                0,
+                0.5,
+                -435
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "animado": {
+            "path": "side/head-animado.png",
+            "sha256": "725ac69c8d14994eb44f476083558cca38ce7e991e6f09564df627e9913052af",
+            "image_to_local": [
+              [
+                0.5,
+                0,
+                -100
+              ],
+              [
+                0,
+                0.5,
+                -435
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "chocado": {
+            "path": "side/head-chocado.png",
+            "sha256": "febd9ec89adca29f40ab39c321138bdd8dfc832e5d532034131cd893b12b5c1e",
+            "image_to_local": [
+              [
+                0.5,
+                0,
+                -100
+              ],
+              [
+                0,
+                0.5,
+                -435
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "vergonha": {
+            "path": "side/head-vergonha.png",
+            "sha256": "dfeef86c30a8b608cbf18512b2917b10a9f029ceb9c0b73b1255e7a0d116aed0",
+            "image_to_local": [
+              [
+                0.5,
+                0,
+                -100
+              ],
+              [
+                0,
+                0.5,
+                -435
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "desconfiado": {
+            "path": "side/head-desconfiado.png",
+            "sha256": "49e8b7cbf1428f72168c6632e4b397f0a1941572c48722a857685d639f07c0d9",
+            "image_to_local": [
+              [
+                0.5,
+                0,
+                -100
+              ],
+              [
+                0,
+                0.5,
+                -435
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ]
+          }
+        }
+      },
+      "arms": {
+        "left": {
+          "socket": [
+            -28.88,
+            -213.39
+          ],
+          "exit_normal": [
+            -0.53,
+            0.848
+          ],
+          "exit_center": [
+            -31.0,
+            -209.998
+          ],
+          "outlet_segment": [
+            [
+              -40.1584,
+              -215.72199999999998
+            ],
+            [
+              -21.8416,
+              -204.274
+            ]
+          ],
+          "cuff_depth": 4,
+          "lengths": [
+            64,
+            62
+          ],
+          "pole": -1,
+          "upper_angle_range_deg": [
+            85,
+            110
+          ],
+          "elbow_bend_range_deg": [
+            5,
+            115
+          ],
+          "max_ik_offset": 80,
+          "ink_width": 4.4,
+          "hand_radius": 7.8,
+          "depth": "far",
+          "layer": "back",
+          "cuff": {
+            "path": "side/cuff-left.png",
+            "sha256": "46b9a3c7b99fef0ce89536805885718227d4b61ff96bd43b51cd5866abc0ad94",
+            "image_to_local": [
+              [
+                0.3333333333333333,
+                0,
+                -90
+              ],
+              [
+                0,
+                0.3333333333333333,
+                -270
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "poses": {
+            "rest": [
+              90,
+              10
+            ],
+            "reach": [
+              105,
+              65
+            ],
+            "offer": [
+              90,
+              110
+            ],
+            "receive": [
+              102,
+              95
+            ],
+            "retract": [
+              95,
+              40
+            ]
+          }
+        },
+        "right": {
+          "socket": [
+            26.6,
+            -208.2
+          ],
+          "exit_normal": [
+            0.6,
+            0.8
+          ],
+          "exit_center": [
+            29.0,
+            -205.0
+          ],
+          "outlet_segment": [
+            [
+              20.36,
+              -198.52
+            ],
+            [
+              37.64,
+              -211.48
+            ]
+          ],
+          "cuff_depth": 4,
+          "lengths": [
+            64,
+            62
+          ],
+          "pole": 1,
+          "upper_angle_range_deg": [
+            45,
+            106
+          ],
+          "elbow_bend_range_deg": [
+            5,
+            115
+          ],
+          "max_ik_offset": 80,
+          "ink_width": 4.4,
+          "hand_radius": 7.8,
+          "depth": "near",
+          "layer": "front",
+          "cuff": {
+            "path": "side/cuff-right.png",
+            "sha256": "2106933df3a84f0f3080408a5e502f3a4726438ffc3f994e126647736f9d7ccc",
+            "image_to_local": [
+              [
+                0.3333333333333333,
+                0,
+                -90
+              ],
+              [
+                0,
+                0.3333333333333333,
+                -270
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ]
+          },
+          "poses": {
+            "rest": [
+              90,
+              10
+            ],
+            "reach": [
+              75,
+              65
+            ],
+            "offer": [
+              90,
+              110
+            ],
+            "receive": [
+              78,
+              95
+            ],
+            "retract": [
+              85,
+              40
+            ]
+          }
+        }
+      },
+      "legs": {
+        "left": {
+          "hip": [
+            -11,
+            -92
+          ],
+          "ankle": [
+            -13,
+            -10.4
+          ],
+          "lengths": [
+            41,
+            41
+          ],
+          "ink_width": 4.4,
+          "foot_size": [
+            15,
+            5.5
+          ],
+          "foot_forward": 1,
+          "plant_y": 0
+        },
+        "right": {
+          "hip": [
+            13,
+            -92
+          ],
+          "ankle": [
+            15,
+            -10.4
+          ],
+          "lengths": [
+            41,
+            41
+          ],
+          "ink_width": 4.4,
+          "foot_size": [
+            15,
+            5.5
+          ],
+          "foot_forward": 1,
+          "plant_y": 0
+        }
+      },
+      "ink_color": "#3a2626",
+      "arm_depth_order": [
+        "left",
+        "right"
+      ],
+      "neck_attachment": {
+        "mount_polygon": [
+          [
+            -12,
+            -258
+          ],
+          [
+            12,
+            -258
+          ],
+          [
+            12,
+            -248
+          ],
+          [
+            -12,
+            -248
+          ]
+        ],
+        "min_overlap_fraction": 0.9,
+        "min_overlap_thickness": 6.0
+      }
+    }
+  },
+  "provenance": {
+    "method": "Pintado 100% por codigo (geradores/pintar_personagem_paris.py) a partir da ficha; nenhuma arte demo/protegida",
+    "ficha": {
+      "id": "poisson",
+      "nome": "André Poisson",
+      "cabelo": "topete",
+      "cor_cabelo": "#6b4426",
+      "roupa": "#b06135",
+      "camisa": "#f4e6ca",
+      "gravata": "#2e6d57",
+      "botoes": "#e2a83b",
+      "bochecha": true,
+      "oculos": true,
+      "bigode": false,
+      "expressoes": [
+        "sorriso",
+        "animado",
+        "chocado",
+        "vergonha",
+        "desconfiado"
+      ],
+      "seed": 27
+    },
+    "new_ai_image_calls": 0,
+    "paid_calls": 0
+  },
+  "required_views": [
+    "front",
+    "three_quarter",
+    "side"
+  ]
+}

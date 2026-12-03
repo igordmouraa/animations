@@ -1,0 +1,339 @@
+{
+  "provider": "edge-tts",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+25%",
+  "lang": "pt",
+  "words": [
+    {
+      "start": 0.07,
+      "end": 0.29,
+      "word": "Você"
+    },
+    {
+      "start": 0.29,
+      "end": 0.82,
+      "word": "compraria"
+    },
+    {
+      "start": 0.83,
+      "end": 0.9,
+      "word": "a"
+    },
+    {
+      "start": 0.91,
+      "end": 1.22,
+      "word": "Torre"
+    },
+    {
+      "start": 1.22,
+      "end": 1.62,
+      "word": "Eiffel"
+    },
+    {
+      "start": 1.91,
+      "end": 3.12,
+      "word": "Em 1925"
+    },
+    {
+      "start": 3.36,
+      "end": 3.47,
+      "word": "em"
+    },
+    {
+      "start": 3.47,
+      "end": 3.86,
+      "word": "Paris"
+    },
+    {
+      "start": 4.17,
+      "end": 4.2,
+      "word": "o"
+    },
+    {
+      "start": 4.2,
+      "end": 4.68,
+      "word": "golpista"
+    },
+    {
+      "start": 4.68,
+      "end": 5.04,
+      "word": "Victor"
+    },
+    {
+      "start": 5.04,
+      "end": 5.43,
+      "word": "Lustig"
+    },
+    {
+      "start": 5.44,
+      "end": 5.87,
+      "word": "fingiu"
+    },
+    {
+      "start": 5.88,
+      "end": 6.05,
+      "word": "ser"
+    },
+    {
+      "start": 6.05,
+      "end": 6.58,
+      "word": "funcionário"
+    },
+    {
+      "start": 6.58,
+      "end": 6.65,
+      "word": "do"
+    },
+    {
+      "start": 6.66,
+      "end": 7.07,
+      "word": "governo"
+    },
+    {
+      "start": 7.37,
+      "end": 7.6,
+      "word": "Disse"
+    },
+    {
+      "start": 7.6,
+      "end": 7.66,
+      "word": "ao"
+    },
+    {
+      "start": 7.67,
+      "end": 8.16,
+      "word": "comerciante"
+    },
+    {
+      "start": 8.16,
+      "end": 8.39,
+      "word": "André"
+    },
+    {
+      "start": 8.39,
+      "end": 8.78,
+      "word": "Poisson"
+    },
+    {
+      "start": 8.78,
+      "end": 8.87,
+      "word": "que"
+    },
+    {
+      "start": 8.87,
+      "end": 8.94,
+      "word": "a"
+    },
+    {
+      "start": 8.94,
+      "end": 9.22,
+      "word": "torre"
+    },
+    {
+      "start": 9.22,
+      "end": 9.39,
+      "word": "ia"
+    },
+    {
+      "start": 9.39,
+      "end": 9.6,
+      "word": "ser"
+    },
+    {
+      "start": 9.61,
+      "end": 10.45,
+      "word": "desmontada"
+    },
+    {
+      "start": 10.46,
+      "end": 10.54,
+      "word": "e"
+    },
+    {
+      "start": 10.55,
+      "end": 11.0,
+      "word": "vendida"
+    },
+    {
+      "start": 11.01,
+      "end": 11.18,
+      "word": "como"
+    },
+    {
+      "start": 11.19,
+      "end": 11.78,
+      "word": "ferro-velho"
+    },
+    {
+      "start": 12.12,
+      "end": 12.36,
+      "word": "Poisson"
+    },
+    {
+      "start": 12.37,
+      "end": 12.65,
+      "word": "ficou"
+    },
+    {
+      "start": 12.65,
+      "end": 13.16,
+      "word": "animado"
+    },
+    {
+      "start": 13.17,
+      "end": 13.21,
+      "word": "e"
+    },
+    {
+      "start": 13.22,
+      "end": 13.53,
+      "word": "pagou"
+    },
+    {
+      "start": 13.53,
+      "end": 13.64,
+      "word": "na"
+    },
+    {
+      "start": 13.65,
+      "end": 13.89,
+      "word": "hora"
+    },
+    {
+      "start": 14.19,
+      "end": 14.48,
+      "word": "Lustig"
+    },
+    {
+      "start": 14.49,
+      "end": 14.76,
+      "word": "pegou"
+    },
+    {
+      "start": 14.77,
+      "end": 14.81,
+      "word": "o"
+    },
+    {
+      "start": 14.81,
+      "end": 15.26,
+      "word": "dinheiro"
+    },
+    {
+      "start": 15.27,
+      "end": 15.32,
+      "word": "e"
+    },
+    {
+      "start": 15.32,
+      "end": 15.67,
+      "word": "sumiu"
+    },
+    {
+      "start": 15.98,
+      "end": 16.1,
+      "word": "De"
+    },
+    {
+      "start": 16.1,
+      "end": 16.56,
+      "word": "vergonha"
+    },
+    {
+      "start": 16.86,
+      "end": 17.18,
+      "word": "Poisson"
+    },
+    {
+      "start": 17.19,
+      "end": 17.49,
+      "word": "nunca"
+    },
+    {
+      "start": 17.49,
+      "end": 17.87,
+      "word": "contou"
+    },
+    {
+      "start": 17.88,
+      "end": 18.02,
+      "word": "para"
+    },
+    {
+      "start": 18.02,
+      "end": 18.04,
+      "word": "a"
+    },
+    {
+      "start": 18.05,
+      "end": 18.5,
+      "word": "polícia"
+    },
+    {
+      "start": 18.8,
+      "end": 18.84,
+      "word": "E"
+    },
+    {
+      "start": 18.84,
+      "end": 18.88,
+      "word": "o"
+    },
+    {
+      "start": 18.88,
+      "end": 19.22,
+      "word": "pior"
+    },
+    {
+      "start": 19.53,
+      "end": 19.97,
+      "word": "Depois"
+    },
+    {
+      "start": 20.36,
+      "end": 20.7,
+      "word": "Lustig"
+    },
+    {
+      "start": 20.7,
+      "end": 21.1,
+      "word": "voltou"
+    },
+    {
+      "start": 21.11,
+      "end": 21.26,
+      "word": "para"
+    },
+    {
+      "start": 21.26,
+      "end": 21.64,
+      "word": "tentar"
+    },
+    {
+      "start": 21.65,
+      "end": 21.98,
+      "word": "vender"
+    },
+    {
+      "start": 21.99,
+      "end": 22.05,
+      "word": "a"
+    },
+    {
+      "start": 22.06,
+      "end": 22.34,
+      "word": "torre"
+    },
+    {
+      "start": 22.35,
+      "end": 22.43,
+      "word": "de"
+    },
+    {
+      "start": 22.44,
+      "end": 22.74,
+      "word": "novo"
+    }
+  ],
+  "method": "edge-tts WordBoundary; alinhe as legendas finais ao áudio real com align_captions.py"
+}

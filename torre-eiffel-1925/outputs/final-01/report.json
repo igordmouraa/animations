@@ -1,0 +1,642 @@
+{
+  "status": "automated_checks_passed_pending_visual_and_user_review",
+  "kind": "preview",
+  "technical_fixture": false,
+  "purpose": "production",
+  "delivery_ready": false,
+  "protected_inputs": [],
+  "ratio": "9:16",
+  "fingerprint": "92784396adf28bcc8e06f952448f3bdeb8dbfb81e4105fc6b78fe18f81ea7f1f",
+  "checked_frames": 740,
+  "arm_poses_checked": 2684,
+  "straight_legs_checked": 2684,
+  "max_prop_contact_error_px": 1.6077746776921858e-13,
+  "external_media_reads": [],
+  "voice_speed": 1,
+  "new_story_acceptance": "not implied by reusing a tested performance",
+  "time_range": {
+    "start": 0.0,
+    "end": 24.666666666666668
+  },
+  "technical_status": "pass",
+  "creative_status": "pending_actual_playback_and_source_review",
+  "user_acceptance": "not_inferred",
+  "review_required": "review-pack then check-review; numeric QC never certifies motion quality",
+  "inputs": {
+    "art/dinheiro.png": "0b569bc1babe4d8cec19de5ad4d7d81a300d2aeb283bac2ac944a3aa20a94bc7",
+    "art/mesa.png": "fad8093a494986cfd6a8e08a5a54ce1601552611e61a5569f7e58754747a8ca1",
+    "art/mundo.json": "078a7bb966ba8f10f09bebde832316f39151e88ed061e9d94c3c188a20316900",
+    "art/mundo.png": "0657054b162c29f7382b6d5af0bf8701398611426258f9f255d3aeeeb9920b5f",
+    "audio/master.wav": "98ade2fb0f9e84ec350e01c81a418eb50b0931a737289fdb6b6188e23175ca4a",
+    "b6_actions.py": "4efcf86cb4f677f1369ca62bb5c87021262c8d92493428f4c91171280760db27",
+    "b6_asset_roles.py": "ade90e92cad1751bd0b010d508501bba73a41a1ffe6c6018dadd4a368ace9c14",
+    "b6_character_preflight.py": "561c976f7e8be8ab446e37cbbfcf2fa8d99e9c2d24219291a4f036000fe67e2d",
+    "b6_iteration.py": "37aac116a54c860aaa5dca66ae7dbc0e68ab9bf2d9296e7c1c49c5e11dc8f1b0",
+    "b6_puppet.py": "adc4bd4ddcbe2bb184381d080e99ebe1f4bd1beb3b0b6b1a841930ae15d5bed8",
+    "b6_space.py": "d006c622d63017d7d6ec1a75a56678204fc70486dae944d2b27170d8ae8d5e50",
+    "caption_renderer.py": "5fc03a3f38dce9f55609f2059077125ecc30b7f5fa1d31580f9e007fcf23200b",
+    "captions.json": "72bf2736ede3d8806d739d26c63fe4624dd4e673f81862b0a7aba9fe5d130683",
+    "characters.json": "a18b4d10af01864d1f42ac0d33e54d1d39aeb2b74ca568d88da01879e178a3ad",
+    "characters/lustig/front/body.png": "ffa1ec26cc8598b7bfc160c0fff743fa963a92fe741a78834f352d9af5e7574c",
+    "characters/lustig/front/cuff-left.png": "199875b042c7fa3214ca37017858af69ff4e29c8004a08301241d797fc74aa13",
+    "characters/lustig/front/cuff-right.png": "9a1d46c79b49456b311ece373efe38b1b00e70870ba213afa98df6d264cfc69a",
+    "characters/lustig/front/head-chocado.png": "bc06dbe250dd3634b4849a2d43ecd16526c3bb134ec1893576d3cd021f357849",
+    "characters/lustig/front/head-desconfiado.png": "3e7b5cf7784d40b07ddad6fb6d9cd11546bd3bf7d4308f9d770d141b64b0f3c4",
+    "characters/lustig/front/head-malandro.png": "931aef80ad255b4706ba2e5b43bb547353d42e9186c746b30d22bb3f6061e1c9",
+    "characters/lustig/front/head-sorriso.png": "44ec99489f2da6bd6b132b5e6db9c578b90442d734fb765da4030186b5d952c9",
+    "characters/lustig/front/head.png": "155543cc18b2f5f71a0a67235ef63db0cf6c84488018b5d33e50a75c07c0df44",
+    "characters/lustig/package.json": "78e1338219e45c8eb8b5141869074f32c959ad88a9af781bc0c7e6c77d8f96e8",
+    "characters/lustig/side/body.png": "61c7508979583943cbf8c8f451ba25f306a5efc5b055fbe4e1fff2e22763cf7b",
+    "characters/lustig/side/cuff-left.png": "46b9a3c7b99fef0ce89536805885718227d4b61ff96bd43b51cd5866abc0ad94",
+    "characters/lustig/side/cuff-right.png": "08295b03f21b9c6cf5c26072b4ad47810080683d511db3171517611004d43fae",
+    "characters/lustig/side/head-chocado.png": "1fbab92cf8a0735e20d2ba4806c5ca791ab0f662bdc26375346fcf2f5608e94f",
+    "characters/lustig/side/head-desconfiado.png": "23d7da7180b72ff852778ba4d9e3994f9394b7acfd14a1c3eef57626fc4a05d6",
+    "characters/lustig/side/head-malandro.png": "043adcbe65758bb0c1c0d0cd8586bfbbc4d9d37edfa5e3ddddf8696127f1825c",
+    "characters/lustig/side/head-sorriso.png": "9134e78460936c53881191903a7a1374afdcc49984410faab273c922bafada34",
+    "characters/lustig/side/head.png": "79b65f3bc9712f31e5745e48835748948e1c0074aa4ab0d25df215f2eef5ae62",
+    "characters/lustig/three_quarter/body.png": "5ad035e67b43e488feea6fefc05997f2e83c33aeb345687bbca3591f30e95088",
+    "characters/lustig/three_quarter/cuff-left.png": "aa262912e15b8793f0d5896acdff53ef11e32ce72f92c08e375b22ff79db8411",
+    "characters/lustig/three_quarter/cuff-right.png": "7f54970c4c9218a0b44c47c85aa8642d25acad5dcdf93123f557a32276ec31e6",
+    "characters/lustig/three_quarter/head-chocado.png": "4ca8b3a71499551f6342b76a06f474c23a3cb63c95cdd013dad389b1e527e82d",
+    "characters/lustig/three_quarter/head-desconfiado.png": "48987426d36f4277e0cee37bb79ef2a85269471f7342bae6900ca3b63344d2f5",
+    "characters/lustig/three_quarter/head-malandro.png": "0c7b60c4f15268d44656b3cabdad29af0495785343d5a2bb8ebe60a3d3b79707",
+    "characters/lustig/three_quarter/head-sorriso.png": "0cb2f1855a005fd962436c765d5f9abee27fecca056e53be13425b89651a697e",
+    "characters/lustig/three_quarter/head.png": "f2e5ee29bb9f89be055a052016f54d8aec26237252c86749d7cd850c5f0db0e6",
+    "characters/poisson/front/body.png": "0230bcc04cdeb1c7bbae884d32b4844d1682533393edb682763f5f173d56cf67",
+    "characters/poisson/front/cuff-left.png": "5b80819eb981b9acff67dcbae499e69a59552d3c59c60751bb3a1b7cf1c3f1c4",
+    "characters/poisson/front/cuff-right.png": "9a1d46c79b49456b311ece373efe38b1b00e70870ba213afa98df6d264cfc69a",
+    "characters/poisson/front/head-animado.png": "8deee1ff920e9d62c098f7befc9ee257e780f0b1c5021954135142890b4dbecd",
+    "characters/poisson/front/head-chocado.png": "fbf7ed721632bc18726e6d5503b398bba038a9e572591598e7b9c32ec2a543e5",
+    "characters/poisson/front/head-desconfiado.png": "53fee7056f40ff21f78464049151d42578cd5352d877d192127dfa8f78ca5b41",
+    "characters/poisson/front/head-sorriso.png": "9e7a148f35f07863f1adcc824934ee7a7d82f49ad9a07b39d035c711c5e9b620",
+    "characters/poisson/front/head-vergonha.png": "11ec29478cb1487f44a00f4e88b9a9382afa277cebedbdef96a02de7348f7ba7",
+    "characters/poisson/front/head.png": "ef240e528adf29bc19673ac409cad43ba59863881e117288478af9192c448200",
+    "characters/poisson/package.json": "fcf5b7c2b5cb404e5ae778ea76551c76832b2bdab30958ffe55f266a3648abef",
+    "characters/poisson/side/body.png": "8aa8962fff4c61321c1be0a61900e3a69c8642a1551d12f2d2d36f6a70f39a49",
+    "characters/poisson/side/cuff-left.png": "46b9a3c7b99fef0ce89536805885718227d4b61ff96bd43b51cd5866abc0ad94",
+    "characters/poisson/side/cuff-right.png": "2106933df3a84f0f3080408a5e502f3a4726438ffc3f994e126647736f9d7ccc",
+    "characters/poisson/side/head-animado.png": "725ac69c8d14994eb44f476083558cca38ce7e991e6f09564df627e9913052af",
+    "characters/poisson/side/head-chocado.png": "febd9ec89adca29f40ab39c321138bdd8dfc832e5d532034131cd893b12b5c1e",
+    "characters/poisson/side/head-desconfiado.png": "49e8b7cbf1428f72168c6632e4b397f0a1941572c48722a857685d639f07c0d9",
+    "characters/poisson/side/head-sorriso.png": "1363aadacc4c6fa8fbc0e91df1411ae4d14dc2254342c3bd33d3b0174f39fc0e",
+    "characters/poisson/side/head-vergonha.png": "dfeef86c30a8b608cbf18512b2917b10a9f029ceb9c0b73b1255e7a0d116aed0",
+    "characters/poisson/side/head.png": "522eda65accf9bd18d292f465372b3fbf56e2afb375c7006cfd459395a864d34",
+    "characters/poisson/three_quarter/body.png": "984c5a6bba298ed27807ed4530f722d8e2cce516fbc7cbc3930e2174c1e5ba59",
+    "characters/poisson/three_quarter/cuff-left.png": "aa262912e15b8793f0d5896acdff53ef11e32ce72f92c08e375b22ff79db8411",
+    "characters/poisson/three_quarter/cuff-right.png": "7f54970c4c9218a0b44c47c85aa8642d25acad5dcdf93123f557a32276ec31e6",
+    "characters/poisson/three_quarter/head-animado.png": "11ff96f116a961a2a4d7de6c4cdba9e0e08d4d2d53cbaf12ee6e4fde62ae0e2f",
+    "characters/poisson/three_quarter/head-chocado.png": "d4f3b8ea6e0c47fb8f4eb5646b09edef1bbbeb192dd8cb983a546cbd67906e44",
+    "characters/poisson/three_quarter/head-desconfiado.png": "d6e535f4997b64946748798e165c0d93f585a25ad10804f74b573677498fa29e",
+    "characters/poisson/three_quarter/head-sorriso.png": "3e91a629c35e2e657c401d011bac1267f2e9eb323c9a8cbd5fc0b478168eaa3d",
+    "characters/poisson/three_quarter/head-vergonha.png": "f307362c47f2dd79f4037ebaec7030f93bf75c3a30c7cee368cc019f20831984",
+    "characters/poisson/three_quarter/head.png": "8044169c9d0469183f79bcec66c7a492570b912d0d2f42659168addcf78cfb76",
+    "fonts/ArchivoBlack.ttf": "dd9a89a019b4849f66ab75455fe7bdf931311042cbb0f0f97acc061539703180",
+    "fonts/OFL-ArchivoBlack.txt": "4cafdbbd100af37a23805af09b7068e4daafb4516dc3d6d52436f4a9d7b4c0d3",
+    "formats/portrait.json": "e05d84278e737fbd77b52667143144759963f7d22e3e3490f0b6218dfa4f75b1",
+    "project.json": "35aa1edde8faff2ab1bb9574ad03cbae7af2193f74450987e84e4ddcbc9ffd10",
+    "run.py": "7e5f021b43d109a0443fbac322e7e710df619c0d28b01fc3ca06653953c59381",
+    "scene.py": "6f1ab99d21e39b5af3ddd0317fe451fc45fb155f35641007a28e8b89df4ccc71",
+    "story.json": "dc719b2d6ccab6571ee78d784959aaebb77978c7f8e09974ca0d448849db1d2f",
+    "engine/manifest.json": "no-v90-engine"
+  },
+  "caption_cues": [
+    {
+      "start": 0.42,
+      "end": 1.18,
+      "text": "Você compraria"
+    },
+    {
+      "start": 1.18,
+      "end": 1.97,
+      "text": "a Torre Eiffel?"
+    },
+    {
+      "start": 1.97,
+      "end": 3.71,
+      "text": "Em 1925,"
+    },
+    {
+      "start": 3.71,
+      "end": 4.52,
+      "text": "em Paris,"
+    },
+    {
+      "start": 4.52,
+      "end": 5.39,
+      "text": "o golpista Victor"
+    },
+    {
+      "start": 5.39,
+      "end": 6.4,
+      "text": "Lustig fingiu ser"
+    },
+    {
+      "start": 6.4,
+      "end": 6.93,
+      "text": "funcionário"
+    },
+    {
+      "start": 6.93,
+      "end": 7.72,
+      "text": "do governo."
+    },
+    {
+      "start": 7.72,
+      "end": 8.02,
+      "text": "Disse ao"
+    },
+    {
+      "start": 8.02,
+      "end": 8.51,
+      "text": "comerciante"
+    },
+    {
+      "start": 8.51,
+      "end": 9.13,
+      "text": "André Poisson"
+    },
+    {
+      "start": 9.13,
+      "end": 9.57,
+      "text": "que a torre"
+    },
+    {
+      "start": 9.57,
+      "end": 9.96,
+      "text": "ia ser"
+    },
+    {
+      "start": 9.96,
+      "end": 10.81,
+      "text": "desmontada"
+    },
+    {
+      "start": 10.81,
+      "end": 11.54,
+      "text": "e vendida como"
+    },
+    {
+      "start": 11.54,
+      "end": 12.47,
+      "text": "ferro-velho."
+    },
+    {
+      "start": 12.47,
+      "end": 13.0,
+      "text": "Poisson ficou"
+    },
+    {
+      "start": 13.0,
+      "end": 13.88,
+      "text": "animado e pagou"
+    },
+    {
+      "start": 13.88,
+      "end": 14.54,
+      "text": "na hora!"
+    },
+    {
+      "start": 14.54,
+      "end": 15.16,
+      "text": "Lustig pegou o"
+    },
+    {
+      "start": 15.16,
+      "end": 16.33,
+      "text": "dinheiro e sumiu!"
+    },
+    {
+      "start": 16.33,
+      "end": 17.21,
+      "text": "De vergonha,"
+    },
+    {
+      "start": 17.21,
+      "end": 17.84,
+      "text": "Poisson nunca"
+    },
+    {
+      "start": 17.84,
+      "end": 18.37,
+      "text": "contou para"
+    },
+    {
+      "start": 18.37,
+      "end": 19.15,
+      "text": "a polícia."
+    },
+    {
+      "start": 19.15,
+      "end": 19.88,
+      "text": "E o pior?"
+    },
+    {
+      "start": 19.88,
+      "end": 20.52,
+      "text": "Depois,"
+    },
+    {
+      "start": 20.71,
+      "end": 21.61,
+      "text": "Lustig voltou para"
+    },
+    {
+      "start": 21.61,
+      "end": 22.34,
+      "text": "tentar vender"
+    },
+    {
+      "start": 22.34,
+      "end": 23.34,
+      "text": "a torre de novo!"
+    }
+  ],
+  "render_profile": "native",
+  "dimensions": [
+    720,
+    1280
+  ],
+  "native_dimensions": [
+    720,
+    1280
+  ],
+  "fps": 30,
+  "reviewable": true,
+  "timings": {
+    "load_seconds": 0.5998,
+    "setup_seconds": 0.1161,
+    "scene_seconds": 300.3114,
+    "validation_seconds": 16.3599,
+    "caption_seconds": 5.1426,
+    "encoder_write_seconds": 1.4775,
+    "mux_seconds": 0.8302,
+    "total_seconds": 328.0008
+  },
+  "caption_sidecars": [
+    "outputs/final-01/captions.srt",
+    "outputs/final-01/captions.vtt"
+  ],
+  "caption_contract": {
+    "profile": {
+      "profile": "eiffel-v44-portrait-archivo-black-v1",
+      "native_design": "9:16",
+      "font_family": "Archivo Black",
+      "font_file": "fonts/ArchivoBlack.ttf",
+      "font_sha256": "dd9a89a019b4849f66ab75455fe7bdf931311042cbb0f0f97acc061539703180",
+      "font_size": 47,
+      "stroke": 4,
+      "fill": "#ffffff",
+      "stroke_fill": "#171319",
+      "supersampling": 3,
+      "resample": "lanczos",
+      "anchor": "ms",
+      "side": 44,
+      "switch": "hard_cut",
+      "autoshrink": false,
+      "pop": false,
+      "baseline": 914,
+      "band": [
+        864,
+        951
+      ]
+    },
+    "renderer_sha256": "5fc03a3f38dce9f55609f2059077125ecc30b7f5fa1d31580f9e007fcf23200b",
+    "font_sha256": "dd9a89a019b4849f66ab75455fe7bdf931311042cbb0f0f97acc061539703180",
+    "cues_sha256": "72bf2736ede3d8806d739d26c63fe4624dd4e673f81862b0a7aba9fe5d130683",
+    "observed_cues": [
+      {
+        "start": 0.42,
+        "end": 1.18,
+        "text": "Você compraria",
+        "raster_bounds": [
+          151,
+          873,
+          569,
+          930
+        ]
+      },
+      {
+        "start": 1.18,
+        "end": 1.97,
+        "text": "a Torre Eiffel?",
+        "raster_bounds": [
+          173,
+          873,
+          546,
+          921
+        ]
+      },
+      {
+        "start": 1.97,
+        "end": 3.71,
+        "text": "Em 1925,",
+        "raster_bounds": [
+          238,
+          875,
+          483,
+          929
+        ]
+      },
+      {
+        "start": 3.71,
+        "end": 4.52,
+        "text": "em Paris,",
+        "raster_bounds": [
+          235,
+          873,
+          484,
+          929
+        ]
+      },
+      {
+        "start": 4.52,
+        "end": 5.39,
+        "text": "o golpista Victor",
+        "raster_bounds": [
+          142,
+          873,
+          579,
+          931
+        ]
+      },
+      {
+        "start": 5.39,
+        "end": 6.4,
+        "text": "Lustig fingiu ser",
+        "raster_bounds": [
+          150,
+          873,
+          573,
+          931
+        ]
+      },
+      {
+        "start": 6.4,
+        "end": 6.93,
+        "text": "funcionário",
+        "raster_bounds": [
+          209,
+          873,
+          510,
+          921
+        ]
+      },
+      {
+        "start": 6.93,
+        "end": 7.72,
+        "text": "do governo.",
+        "raster_bounds": [
+          205,
+          873,
+          513,
+          931
+        ]
+      },
+      {
+        "start": 7.72,
+        "end": 8.02,
+        "text": "Disse ao",
+        "raster_bounds": [
+          247,
+          873,
+          475,
+          921
+        ]
+      },
+      {
+        "start": 8.02,
+        "end": 8.51,
+        "text": "comerciante",
+        "raster_bounds": [
+          193,
+          873,
+          527,
+          921
+        ]
+      },
+      {
+        "start": 8.51,
+        "end": 9.13,
+        "text": "André Poisson",
+        "raster_bounds": [
+          170,
+          873,
+          548,
+          921
+        ]
+      },
+      {
+        "start": 9.13,
+        "end": 9.57,
+        "text": "que a torre",
+        "raster_bounds": [
+          213,
+          875,
+          507,
+          930
+        ]
+      },
+      {
+        "start": 9.57,
+        "end": 9.96,
+        "text": "ia ser",
+        "raster_bounds": [
+          285,
+          873,
+          438,
+          921
+        ]
+      },
+      {
+        "start": 9.96,
+        "end": 10.81,
+        "text": "desmontada",
+        "raster_bounds": [
+          197,
+          873,
+          524,
+          921
+        ]
+      },
+      {
+        "start": 10.81,
+        "end": 11.54,
+        "text": "e vendida como",
+        "raster_bounds": [
+          153,
+          873,
+          567,
+          921
+        ]
+      },
+      {
+        "start": 11.54,
+        "end": 12.47,
+        "text": "ferro-velho.",
+        "raster_bounds": [
+          207,
+          873,
+          510,
+          921
+        ]
+      },
+      {
+        "start": 12.47,
+        "end": 13.0,
+        "text": "Poisson ficou",
+        "raster_bounds": [
+          186,
+          873,
+          534,
+          921
+        ]
+      },
+      {
+        "start": 13.0,
+        "end": 13.88,
+        "text": "animado e pagou",
+        "raster_bounds": [
+          135,
+          873,
+          584,
+          931
+        ]
+      },
+      {
+        "start": 13.88,
+        "end": 14.54,
+        "text": "na hora!",
+        "raster_bounds": [
+          251,
+          873,
+          469,
+          921
+        ]
+      },
+      {
+        "start": 14.54,
+        "end": 15.16,
+        "text": "Lustig pegou o",
+        "raster_bounds": [
+          167,
+          873,
+          555,
+          931
+        ]
+      },
+      {
+        "start": 15.16,
+        "end": 16.33,
+        "text": "dinheiro e sumiu!",
+        "raster_bounds": [
+          134,
+          873,
+          585,
+          921
+        ]
+      },
+      {
+        "start": 16.33,
+        "end": 17.21,
+        "text": "De vergonha,",
+        "raster_bounds": [
+          188,
+          873,
+          533,
+          931
+        ]
+      },
+      {
+        "start": 17.21,
+        "end": 17.84,
+        "text": "Poisson nunca",
+        "raster_bounds": [
+          171,
+          873,
+          553,
+          921
+        ]
+      },
+      {
+        "start": 17.84,
+        "end": 18.37,
+        "text": "contou para",
+        "raster_bounds": [
+          201,
+          875,
+          521,
+          930
+        ]
+      },
+      {
+        "start": 18.37,
+        "end": 19.15,
+        "text": "a polícia.",
+        "raster_bounds": [
+          237,
+          873,
+          481,
+          930
+        ]
+      },
+      {
+        "start": 19.15,
+        "end": 19.88,
+        "text": "E o pior?",
+        "raster_bounds": [
+          244,
+          873,
+          477,
+          930
+        ]
+      },
+      {
+        "start": 19.88,
+        "end": 20.52,
+        "text": "Depois,",
+        "raster_bounds": [
+          261,
+          873,
+          459,
+          930
+        ]
+      },
+      {
+        "start": 20.71,
+        "end": 21.61,
+        "text": "Lustig voltou para",
+        "raster_bounds": [
+          124,
+          873,
+          598,
+          931
+        ]
+      },
+      {
+        "start": 21.61,
+        "end": 22.34,
+        "text": "tentar vender",
+        "raster_bounds": [
+          182,
+          873,
+          540,
+          921
+        ]
+      },
+      {
+        "start": 22.34,
+        "end": 23.34,
+        "text": "a torre de novo!",
+        "raster_bounds": [
+          152,
+          873,
+          567,
+          921
+        ]
+      }
+    ],
+    "limitation": "Configuration, font identity and measured caption raster only; decoded pixels, semantic speech timing and AV readability still require review."
+  },
+  "video": "outputs/final-01/preview.mp4",
+  "video_sha256": "e3d9ced7cbf428386cfa1302cb9c5046fc6a9f2526c8a6b9d62c4b4052f82aa0"
+}

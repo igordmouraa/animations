@@ -1,0 +1,13 @@
+{
+  "project_reads": [
+    "art/dinheiro.png",
+    "art/mesa.png",
+    "art/mundo.png",
+    "b6_asset_roles.py",
+    "b6_space.py",
+    "caption_renderer.py",
+    "fonts/ArchivoBlack.ttf",
+    "scene.py"
+  ],
+  "external_media_reads": []
+}

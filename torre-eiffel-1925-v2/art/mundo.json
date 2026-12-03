@@ -1,0 +1,13 @@
+{
+  "arquivo": "mundo.png",
+  "px_por_unidade": 1.6,
+  "largura": 1800,
+  "altura": 1500,
+  "chao_y": 1000,
+  "regioes_x": {
+    "esquerda": 360.0,
+    "centro": 900.0,
+    "direita": 1440.0
+  },
+  "nota": "Paris 1925 com Torre Eiffel pintada em guache B6; pes em y=1000"
+}

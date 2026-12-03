@@ -1,0 +1,93 @@
+{
+  "shots": [
+    {
+      "id": "abertura_torre",
+      "start": 0.0,
+      "end": 4.5,
+      "composition": "Plano aberto de Paris 1925 com a Torre Eiffel e placa azul PARIS 1925 no topo, descendo ate Victor Lustig e Andre Poisson ao lado da mesinha com dinheiro",
+      "action": "Abertura apresentando Paris 1925, a Torre Eiffel e os dois personagens",
+      "camera": "Inclinacao suave para baixo e aproximacao lenta de s=1.18 para s=1.32",
+      "transition": "corte seco"
+    },
+    {
+      "id": "lustig_golpe",
+      "start": 4.5,
+      "end": 7.7,
+      "composition": "Dois-plano favorecendo Victor Lustig a esquerda com chapeu elegante, bigode e sorriso malandro",
+      "action": "Lustig vira em tres quartos se passando por funcionario do governo com acenos confiantes; Poisson ouve desconfiado",
+      "camera": "Aproximacao sutil de s=1.38 para s=1.44",
+      "transition": "corte seco"
+    },
+    {
+      "id": "historia_ferro_velho",
+      "start": 7.7,
+      "end": 12.4,
+      "composition": "Dois-plano de perfil frente a frente sob o arco da Torre Eiffel, favorecendo as reacoes de Poisson a direita",
+      "action": "Lustig conta que a torre vai ser desmontada; Poisson vai de desconfiado a chocado e depois sorri interessado",
+      "camera": "Empurrao leve de s=1.36 para s=1.42",
+      "transition": "corte seco"
+    },
+    {
+      "id": "pagamento_troca",
+      "start": 12.4,
+      "end": 15.85,
+      "composition": "Dois-plano centrado na mesinha e no maco de dinheiro diante do arco da Torre Eiffel",
+      "action": "Poisson fica animado, pega o dinheiro na mesa e passa de mao em mao para Lustig com contato compartilhado; Lustig puxa a grana sorrindo",
+      "camera": "Empurrao dramatico na passagem do dinheiro de s=1.40 para s=1.47",
+      "transition": "corte seco"
+    },
+    {
+      "id": "vergonha_sozinho",
+      "start": 15.85,
+      "end": 20.45,
+      "composition": "Enquadramento em Poisson sozinho ao lado da mesinha vazia apos Lustig sumir com o dinheiro",
+      "action": "Poisson fica chocado ao perceber o golpe, cora de vergonha com gota de suor, vira para a camera e volta a ficar chocado no gancho final",
+      "camera": "Aproximacao sobre Poisson sozinho de s=1.46 para s=1.58",
+      "transition": "corte seco"
+    },
+    {
+      "id": "lustig_voltou",
+      "start": 20.45,
+      "end": 24.67,
+      "composition": "Dois-plano de virada com Lustig de volta de frente para a camera e Poisson de perfil chocado, revelando a Torre Eiffel atras",
+      "action": "Lustig reaparece sorrindo com cara de pau pronto para vender a torre de novo enquanto Poisson encara chocado",
+      "camera": "Aproximacao sutil de s=1.38 para s=1.44 mantendo a Torre Eiffel atras",
+      "transition": "fim"
+    }
+  ],
+  "cast": {
+    "lustig": {
+      "role": "Victor Lustig, golpista elegante que recebe o dinheiro",
+      "package": "characters/lustig",
+      "views": ["front", "three_quarter", "side"],
+      "shot_ids": [
+        "abertura_torre",
+        "lustig_golpe",
+        "historia_ferro_velho",
+        "pagamento_troca",
+        "lustig_voltou"
+      ]
+    },
+    "poisson": {
+      "role": "Andre Poisson, comerciante animado que paga e fica com vergonha",
+      "package": "characters/poisson",
+      "views": ["front", "three_quarter", "side"],
+      "shot_ids": [
+        "abertura_torre",
+        "lustig_golpe",
+        "historia_ferro_velho",
+        "pagamento_troca",
+        "vergonha_sozinho",
+        "lustig_voltou"
+      ]
+    }
+  },
+  "beats": [
+    {"start": 0.0, "end": 4.5, "action": "Gancho sobre comprar a Torre Eiffel e apresentacao de Paris 1925"},
+    {"start": 4.5, "end": 7.7, "action": "Victor Lustig se passa por funcionario do governo"},
+    {"start": 7.7, "end": 12.4, "action": "Lustig inventa que a torre sera desmontada e vendida como ferro-velho"},
+    {"start": 12.4, "end": 15.85, "action": "Poisson animado paga e o dinheiro passa de mao em mao ate Lustig sumir"},
+    {"start": 15.85, "end": 20.45, "action": "Com vergonha, Poisson sozinho nunca chama a policia"},
+    {"start": 20.45, "end": 24.67, "action": "Virada: Lustig volta para tentar vender a torre de novo"}
+  ]
+}

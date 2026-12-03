@@ -1,0 +1,15 @@
+{
+  "id": "poisson",
+  "nome": "André Poisson",
+  "cabelo": "topete",
+  "cor_cabelo": "#6b4426",
+  "roupa": "#b06135",
+  "camisa": "#f4e6ca",
+  "gravata": "#2e6d57",
+  "botoes": "#e2a83b",
+  "bochecha": true,
+  "oculos": true,
+  "bigode": false,
+  "expressoes": ["sorriso", "animado", "chocado", "vergonha", "desconfiado"],
+  "seed": 27
+}

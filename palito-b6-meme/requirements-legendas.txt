@@ -1,0 +1,2 @@
+# Opcional: legenda alinhada ao audio real (melhor que o tempo do edge-tts)
+faster-whisper

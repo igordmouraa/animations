@@ -1,0 +1,19 @@
+{
+  "id": "lustig",
+  "nome": "Victor Lustig",
+  "cabelo": "chapeu_elegante",
+  "cor_cabelo": "#2c2220",
+  "cor_chapeu": "#2f3545",
+  "fita_chapeu": "#9e2f38",
+  "roupa": "#2c3547",
+  "camisa": "#f6f0e2",
+  "gravata": "#9e2f38",
+  "botoes": "#e5b84b",
+  "lenco": "#f6f0e2",
+  "bochecha": false,
+  "oculos": false,
+  "bigode": true,
+  "bigode_elegante": true,
+  "expressoes": ["sorriso", "desconfiado", "malandro", "chocado"],
+  "seed": 11
+}

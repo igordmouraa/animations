@@ -1,0 +1,84 @@
+{
+  "version": 2,
+  "style": "B6",
+  "renderer": "b6-production-v1",
+  "purpose": "production",
+  "stage": "authored",
+  "duration": 24.666666666666668,
+  "fps": 30,
+  "scene": "scene.py",
+  "story": "story.json",
+  "captions": "captions.json",
+  "formats": {
+    "9:16": "formats/portrait.json"
+  },
+  "voice": {
+    "name": "edge-tts pt-BR en-US-AndrewMultilingualNeural +25% (narracao) + trilha/efeitos da skill",
+    "path": "audio/master.wav",
+    "sha256": "98ade2fb0f9e84ec350e01c81a418eb50b0931a737289fdb6b6188e23175ca4a",
+    "speed": 1,
+    "source": "scripts/local_tts.py + scripts/mixar_audio.py; sem aceleracao",
+    "mix": {
+      "master": "master.wav",
+      "duracao": 24.666666666666668,
+      "quadros": 740,
+      "lead": 0.35,
+      "narracao": "narracao.wav",
+      "narracao_duracao": 23.04,
+      "velocidade": 1,
+      "musica": "/home/igor/Documentos/projects/animations/palito-b6-meme/assets/audio/musica/bgm-sneaky-snitch.mp3",
+      "musica_db": -21.0,
+      "efeitos": [
+        {
+          "t": 13.1,
+          "arquivo": "/home/igor/Documentos/projects/animations/palito-b6-meme/assets/audio/efeitos/papel.wav",
+          "db": -10.0
+        },
+        {
+          "t": 14.35,
+          "arquivo": "/home/igor/Documentos/projects/animations/palito-b6-meme/assets/audio/efeitos/dinheiro-nota.wav",
+          "db": -8.0
+        },
+        {
+          "t": 15.85,
+          "arquivo": "/home/igor/Documentos/projects/animations/palito-b6-meme/assets/audio/efeitos/whoosh.wav",
+          "db": -10.0
+        },
+        {
+          "t": 16.4,
+          "arquivo": "/home/igor/Documentos/projects/animations/palito-b6-meme/assets/audio/efeitos/squeak.wav",
+          "db": -13.0
+        },
+        {
+          "t": 20.45,
+          "arquivo": "/home/igor/Documentos/projects/animations/palito-b6-meme/assets/audio/efeitos/bing.mp3",
+          "db": -11.0
+        }
+      ]
+    }
+  },
+  "bindings": null,
+  "character_system": {
+    "schema": "b6-character-system/1",
+    "registry": "characters.json"
+  },
+  "caption_font_variant": "archivo-black",
+  "inputs": [
+    "b6_space.py",
+    "caption_renderer.py",
+    "b6_puppet.py",
+    "b6_asset_roles.py",
+    "b6_actions.py",
+    "b6_iteration.py",
+    "b6_character_preflight.py",
+    "fonts/ArchivoBlack.ttf",
+    "fonts/OFL-ArchivoBlack.txt",
+    "art/dinheiro.png",
+    "art/mesa.png",
+    "art/mundo.json",
+    "art/mundo.png"
+  ],
+  "review": {
+    "status": "pending_user_review"
+  }
+}

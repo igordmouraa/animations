@@ -1,0 +1,38 @@
+{
+  "master": "master.wav",
+  "duracao": 24.666666666666668,
+  "quadros": 740,
+  "lead": 0.35,
+  "narracao": "narracao.wav",
+  "narracao_duracao": 23.04,
+  "velocidade": 1,
+  "musica": "/home/igor/Documentos/projects/animations/palito-b6-meme/assets/audio/musica/bgm-sneaky-snitch.mp3",
+  "musica_db": -21.0,
+  "efeitos": [
+    {
+      "t": 13.1,
+      "arquivo": "/home/igor/Documentos/projects/animations/palito-b6-meme/assets/audio/efeitos/papel.wav",
+      "db": -10.0
+    },
+    {
+      "t": 14.35,
+      "arquivo": "/home/igor/Documentos/projects/animations/palito-b6-meme/assets/audio/efeitos/dinheiro-nota.wav",
+      "db": -8.0
+    },
+    {
+      "t": 15.85,
+      "arquivo": "/home/igor/Documentos/projects/animations/palito-b6-meme/assets/audio/efeitos/whoosh.wav",
+      "db": -10.0
+    },
+    {
+      "t": 16.4,
+      "arquivo": "/home/igor/Documentos/projects/animations/palito-b6-meme/assets/audio/efeitos/squeak.wav",
+      "db": -13.0
+    },
+    {
+      "t": 20.45,
+      "arquivo": "/home/igor/Documentos/projects/animations/palito-b6-meme/assets/audio/efeitos/bing.mp3",
+      "db": -11.0
+    }
+  ]
+}
